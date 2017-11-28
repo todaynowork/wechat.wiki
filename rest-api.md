@@ -35,7 +35,7 @@ POST
 	replace:true
 }
 
-# refer to two dimension code 
+# refer to two dimension code - 链接结尾的反斜线，不可以删除
 /2_d_code/{file name , returned by create two dimension code, or select by object id and scene }/
 https://www.todaynowork.group/wechat-du-1.0/2_d_code/8b2d5898-5b09-4c93-bbd2-84623e164763.jpg/
 
